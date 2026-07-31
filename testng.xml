@@ -11,6 +11,7 @@
             <class name="test.LoginTest"/>
             <class name="test.CheckboxTest"/>
             <class name="test.DropdownTest"/>
+            <class name="test.JavaScriptAlertsTest"/>
 
         </classes>
 

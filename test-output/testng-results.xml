@@ -1,221 +1,287 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+<testng-results ignored="0" total="17" passed="17" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-08-01T02:00:01 EEST" name="Automation Suite" finished-at="2026-08-01T02:00:57 EEST" duration-ms="56157">
+  <suite started-at="2026-08-01T02:32:23 EEST" name="Automation Suite" finished-at="2026-08-01T02:33:37 EEST" duration-ms="74087">
     <groups>
     </groups>
-    <test started-at="2026-08-01T02:00:01 EEST" name="Regression Tests" finished-at="2026-08-01T02:00:57 EEST" duration-ms="56157">
+    <test started-at="2026-08-01T02:32:23 EEST" name="Regression Tests" finished-at="2026-08-01T02:33:37 EEST" duration-ms="74087">
       <class name="test.CheckboxTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:32 EEST" name="setup" finished-at="2026-08-01T02:00:33 EEST" duration-ms="856" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:54 EEST" name="setup" finished-at="2026-08-01T02:32:55 EEST" duration-ms="848" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:33 EEST" name="initialize" finished-at="2026-08-01T02:00:35 EEST" duration-ms="2043" status="PASS">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:55 EEST" name="initialize" finished-at="2026-08-01T02:32:57 EEST" duration-ms="2371" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialize -->
-        <test-method signature="checkCheckbox1()[pri:1, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:35 EEST" name="checkCheckbox1" finished-at="2026-08-01T02:00:35 EEST" duration-ms="183" status="PASS">
+        <test-method signature="checkCheckbox1()[pri:1, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:57 EEST" name="checkCheckbox1" finished-at="2026-08-01T02:32:58 EEST" duration-ms="307" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- checkCheckbox1 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:35 EEST" name="tearDown" finished-at="2026-08-01T02:00:35 EEST" duration-ms="335" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:58 EEST" name="tearDown" finished-at="2026-08-01T02:32:58 EEST" duration-ms="262" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:35 EEST" name="setup" finished-at="2026-08-01T02:00:36 EEST" duration-ms="893" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:58 EEST" name="setup" finished-at="2026-08-01T02:32:59 EEST" duration-ms="961" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:36 EEST" name="initialize" finished-at="2026-08-01T02:00:38 EEST" duration-ms="2151" status="PASS">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:32:59 EEST" name="initialize" finished-at="2026-08-01T02:33:01 EEST" duration-ms="2335" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialize -->
-        <test-method signature="uncheckCheckbox2()[pri:2, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:38 EEST" name="uncheckCheckbox2" finished-at="2026-08-01T02:00:39 EEST" duration-ms="196" status="PASS">
+        <test-method signature="uncheckCheckbox2()[pri:2, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:01 EEST" name="uncheckCheckbox2" finished-at="2026-08-01T02:33:02 EEST" duration-ms="348" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- uncheckCheckbox2 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:39 EEST" name="tearDown" finished-at="2026-08-01T02:00:39 EEST" duration-ms="287" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:02 EEST" name="tearDown" finished-at="2026-08-01T02:33:02 EEST" duration-ms="326" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:39 EEST" name="setup" finished-at="2026-08-01T02:00:40 EEST" duration-ms="866" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:02 EEST" name="setup" finished-at="2026-08-01T02:33:03 EEST" duration-ms="825" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:40 EEST" name="initialize" finished-at="2026-08-01T02:00:42 EEST" duration-ms="2220" status="PASS">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:03 EEST" name="initialize" finished-at="2026-08-01T02:33:05 EEST" duration-ms="2159" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialize -->
-        <test-method signature="verifyCheckboxState()[pri:3, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:42 EEST" name="verifyCheckboxState" finished-at="2026-08-01T02:00:42 EEST" duration-ms="162" status="PASS">
+        <test-method signature="verifyCheckboxState()[pri:3, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:05 EEST" name="verifyCheckboxState" finished-at="2026-08-01T02:33:05 EEST" duration-ms="62" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCheckboxState -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:42 EEST" name="tearDown" finished-at="2026-08-01T02:00:43 EEST" duration-ms="370" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:05 EEST" name="tearDown" finished-at="2026-08-01T02:33:05 EEST" duration-ms="342" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:43 EEST" name="setup" finished-at="2026-08-01T02:00:43 EEST" duration-ms="889" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:05 EEST" name="setup" finished-at="2026-08-01T02:33:06 EEST" duration-ms="849" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:43 EEST" name="initialize" finished-at="2026-08-01T02:00:46 EEST" duration-ms="2152" status="PASS">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:06 EEST" name="initialize" finished-at="2026-08-01T02:33:09 EEST" duration-ms="2531" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialize -->
-        <test-method signature="toggleCheckbox()[pri:4, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:46 EEST" name="toggleCheckbox" finished-at="2026-08-01T02:00:46 EEST" duration-ms="248" status="PASS">
+        <test-method signature="toggleCheckbox()[pri:4, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:09 EEST" name="toggleCheckbox" finished-at="2026-08-01T02:33:09 EEST" duration-ms="238" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- toggleCheckbox -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@75c56eb9]" started-at="2026-08-01T02:00:46 EEST" name="tearDown" finished-at="2026-08-01T02:00:46 EEST" duration-ms="329" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CheckboxTest@5e17553a]" started-at="2026-08-01T02:33:09 EEST" name="tearDown" finished-at="2026-08-01T02:33:09 EEST" duration-ms="362" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- test.CheckboxTest -->
       <class name="test.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:01 EEST" name="setup" finished-at="2026-08-01T02:00:02 EEST" duration-ms="1167" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:23 EEST" name="setup" finished-at="2026-08-01T02:32:24 EEST" duration-ms="1159" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:02 EEST" name="initPages" finished-at="2026-08-01T02:00:03 EEST" duration-ms="1243" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:24 EEST" name="initPages" finished-at="2026-08-01T02:32:27 EEST" duration-ms="2912" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="validLogin()[pri:1, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:03 EEST" name="validLogin" finished-at="2026-08-01T02:00:06 EEST" duration-ms="3035" status="PASS">
+        <test-method signature="validLogin()[pri:1, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:27 EEST" name="validLogin" finished-at="2026-08-01T02:32:28 EEST" duration-ms="1125" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:06 EEST" name="tearDown" finished-at="2026-08-01T02:00:07 EEST" duration-ms="371" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:28 EEST" name="tearDown" finished-at="2026-08-01T02:32:28 EEST" duration-ms="243" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:07 EEST" name="setup" finished-at="2026-08-01T02:00:07 EEST" duration-ms="894" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:28 EEST" name="setup" finished-at="2026-08-01T02:32:29 EEST" duration-ms="818" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:07 EEST" name="initPages" finished-at="2026-08-01T02:00:10 EEST" duration-ms="2684" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:29 EEST" name="initPages" finished-at="2026-08-01T02:32:32 EEST" duration-ms="2866" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="invalidUsername()[pri:2, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:10 EEST" name="invalidUsername" finished-at="2026-08-01T02:00:11 EEST" duration-ms="1130" status="PASS">
+        <test-method signature="invalidUsername()[pri:2, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:32 EEST" name="invalidUsername" finished-at="2026-08-01T02:32:33 EEST" duration-ms="662" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:11 EEST" name="tearDown" finished-at="2026-08-01T02:00:12 EEST" duration-ms="333" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:33 EEST" name="tearDown" finished-at="2026-08-01T02:32:33 EEST" duration-ms="168" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:12 EEST" name="setup" finished-at="2026-08-01T02:00:13 EEST" duration-ms="905" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:33 EEST" name="setup" finished-at="2026-08-01T02:32:34 EEST" duration-ms="791" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:13 EEST" name="initPages" finished-at="2026-08-01T02:00:15 EEST" duration-ms="2277" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:34 EEST" name="initPages" finished-at="2026-08-01T02:32:36 EEST" duration-ms="2618" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="invalidPassword()[pri:3, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:15 EEST" name="invalidPassword" finished-at="2026-08-01T02:00:16 EEST" duration-ms="985" status="PASS">
+        <test-method signature="invalidPassword()[pri:3, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:36 EEST" name="invalidPassword" finished-at="2026-08-01T02:32:38 EEST" duration-ms="1330" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:16 EEST" name="tearDown" finished-at="2026-08-01T02:00:16 EEST" duration-ms="444" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:38 EEST" name="tearDown" finished-at="2026-08-01T02:32:38 EEST" duration-ms="263" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:16 EEST" name="setup" finished-at="2026-08-01T02:00:17 EEST" duration-ms="896" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:38 EEST" name="setup" finished-at="2026-08-01T02:32:39 EEST" duration-ms="920" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:17 EEST" name="initPages" finished-at="2026-08-01T02:00:21 EEST" duration-ms="4044" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:39 EEST" name="initPages" finished-at="2026-08-01T02:32:42 EEST" duration-ms="2738" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="emptyUsername()[pri:4, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:21 EEST" name="emptyUsername" finished-at="2026-08-01T02:00:22 EEST" duration-ms="924" status="PASS">
+        <test-method signature="emptyUsername()[pri:4, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:42 EEST" name="emptyUsername" finished-at="2026-08-01T02:32:43 EEST" duration-ms="1057" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- emptyUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:22 EEST" name="tearDown" finished-at="2026-08-01T02:00:22 EEST" duration-ms="316" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:43 EEST" name="tearDown" finished-at="2026-08-01T02:32:43 EEST" duration-ms="332" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:22 EEST" name="setup" finished-at="2026-08-01T02:00:23 EEST" duration-ms="885" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:43 EEST" name="setup" finished-at="2026-08-01T02:32:44 EEST" duration-ms="865" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:23 EEST" name="initPages" finished-at="2026-08-01T02:00:26 EEST" duration-ms="2256" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:44 EEST" name="initPages" finished-at="2026-08-01T02:32:47 EEST" duration-ms="3172" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="emptyPassword()[pri:5, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:26 EEST" name="emptyPassword" finished-at="2026-08-01T02:00:26 EEST" duration-ms="879" status="PASS">
+        <test-method signature="emptyPassword()[pri:5, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:47 EEST" name="emptyPassword" finished-at="2026-08-01T02:32:48 EEST" duration-ms="1128" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- emptyPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:26 EEST" name="tearDown" finished-at="2026-08-01T02:00:27 EEST" duration-ms="274" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:48 EEST" name="tearDown" finished-at="2026-08-01T02:32:48 EEST" duration-ms="263" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:27 EEST" name="setup" finished-at="2026-08-01T02:00:28 EEST" duration-ms="873" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:48 EEST" name="setup" finished-at="2026-08-01T02:32:49 EEST" duration-ms="874" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:28 EEST" name="initPages" finished-at="2026-08-01T02:00:30 EEST" duration-ms="2319" status="PASS">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:49 EEST" name="initPages" finished-at="2026-08-01T02:32:52 EEST" duration-ms="2676" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initPages -->
-        <test-method signature="logout()[pri:6, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:30 EEST" name="logout" finished-at="2026-08-01T02:00:32 EEST" duration-ms="1654" status="PASS">
+        <test-method signature="logout()[pri:6, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:52 EEST" name="logout" finished-at="2026-08-01T02:32:54 EEST" duration-ms="1739" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@383dc82c]" started-at="2026-08-01T02:00:32 EEST" name="tearDown" finished-at="2026-08-01T02:00:32 EEST" duration-ms="329" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@5f9edf14]" started-at="2026-08-01T02:32:54 EEST" name="tearDown" finished-at="2026-08-01T02:32:54 EEST" duration-ms="321" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- test.LoginTest -->
-      <class name="test.DropdownTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:46 EEST" name="setup" finished-at="2026-08-01T02:00:47 EEST" duration-ms="908" status="PASS">
+      <class name="test.JavaScriptAlertsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:21 EEST" name="setup" finished-at="2026-08-01T02:33:22 EEST" duration-ms="813" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:47 EEST" name="setupPage" finished-at="2026-08-01T02:00:49 EEST" duration-ms="2176" status="PASS">
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:22 EEST" name="setupPage" finished-at="2026-08-01T02:33:25 EEST" duration-ms="2661" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupPage -->
-        <test-method signature="selectOption1()[pri:1, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:49 EEST" name="selectOption1" finished-at="2026-08-01T02:00:50 EEST" duration-ms="182" status="PASS">
+        <test-method signature="acceptAlert()[pri:1, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:25 EEST" name="acceptAlert" finished-at="2026-08-01T02:33:25 EEST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acceptAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:25 EEST" name="tearDown" finished-at="2026-08-01T02:33:25 EEST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:25 EEST" name="setup" finished-at="2026-08-01T02:33:26 EEST" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:26 EEST" name="setupPage" finished-at="2026-08-01T02:33:28 EEST" duration-ms="2365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="dismissConfirm()[pri:2, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:28 EEST" name="dismissConfirm" finished-at="2026-08-01T02:33:29 EEST" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dismissConfirm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:29 EEST" name="tearDown" finished-at="2026-08-01T02:33:29 EEST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:29 EEST" name="setup" finished-at="2026-08-01T02:33:30 EEST" duration-ms="938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:30 EEST" name="setupPage" finished-at="2026-08-01T02:33:33 EEST" duration-ms="2683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="enterTextInPrompt()[pri:3, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:33 EEST" name="enterTextInPrompt" finished-at="2026-08-01T02:33:33 EEST" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterTextInPrompt -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:33 EEST" name="tearDown" finished-at="2026-08-01T02:33:33 EEST" duration-ms="371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:33 EEST" name="setup" finished-at="2026-08-01T02:33:34 EEST" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:34 EEST" name="setupPage" finished-at="2026-08-01T02:33:36 EEST" duration-ms="2184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyResultMessage()[pri:4, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:36 EEST" name="verifyResultMessage" finished-at="2026-08-01T02:33:37 EEST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResultMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.JavaScriptAlertsTest@56dc1551]" started-at="2026-08-01T02:33:37 EEST" name="tearDown" finished-at="2026-08-01T02:33:37 EEST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.JavaScriptAlertsTest -->
+      <class name="test.DropdownTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:09 EEST" name="setup" finished-at="2026-08-01T02:33:10 EEST" duration-ms="823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:10 EEST" name="setupPage" finished-at="2026-08-01T02:33:13 EEST" duration-ms="2538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="selectOption1()[pri:1, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:13 EEST" name="selectOption1" finished-at="2026-08-01T02:33:13 EEST" duration-ms="232" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- selectOption1 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:50 EEST" name="tearDown" finished-at="2026-08-01T02:00:50 EEST" duration-ms="260" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:13 EEST" name="tearDown" finished-at="2026-08-01T02:33:13 EEST" duration-ms="360" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:50 EEST" name="setup" finished-at="2026-08-01T02:00:51 EEST" duration-ms="933" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:13 EEST" name="setup" finished-at="2026-08-01T02:33:14 EEST" duration-ms="860" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:51 EEST" name="setupPage" finished-at="2026-08-01T02:00:53 EEST" duration-ms="2091" status="PASS">
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:14 EEST" name="setupPage" finished-at="2026-08-01T02:33:16 EEST" duration-ms="2327" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupPage -->
-        <test-method signature="selectOption2()[pri:2, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:53 EEST" name="selectOption2" finished-at="2026-08-01T02:00:53 EEST" duration-ms="182" status="PASS">
+        <test-method signature="selectOption2()[pri:2, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:16 EEST" name="selectOption2" finished-at="2026-08-01T02:33:17 EEST" duration-ms="148" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- selectOption2 -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:53 EEST" name="tearDown" finished-at="2026-08-01T02:00:53 EEST" duration-ms="319" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:17 EEST" name="tearDown" finished-at="2026-08-01T02:33:17 EEST" duration-ms="364" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:53 EEST" name="setup" finished-at="2026-08-01T02:00:54 EEST" duration-ms="928" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:17 EEST" name="setup" finished-at="2026-08-01T02:33:18 EEST" duration-ms="859" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:54 EEST" name="setupPage" finished-at="2026-08-01T02:00:56 EEST" duration-ms="1992" status="PASS">
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:18 EEST" name="setupPage" finished-at="2026-08-01T02:33:21 EEST" duration-ms="2874" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupPage -->
-        <test-method signature="verifySelectedOption()[pri:3, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:56 EEST" name="verifySelectedOption" finished-at="2026-08-01T02:00:56 EEST" duration-ms="150" status="PASS">
+        <test-method signature="verifySelectedOption()[pri:3, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:21 EEST" name="verifySelectedOption" finished-at="2026-08-01T02:33:21 EEST" duration-ms="207" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySelectedOption -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@4bc222e]" started-at="2026-08-01T02:00:56 EEST" name="tearDown" finished-at="2026-08-01T02:00:57 EEST" duration-ms="320" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DropdownTest@3eb91815]" started-at="2026-08-01T02:33:21 EEST" name="tearDown" finished-at="2026-08-01T02:33:21 EEST" duration-ms="364" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">13 methods,   13 passed</span>
+                    <span class="method-stats">17 methods,   17 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +103,17 @@
                     <div class="method-list-content passed suite-Automation_Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="test.JavaScriptAlertsTest" class="method navigator-link" hash-for-method="acceptAlert">acceptAlert</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Automation_Suite" title="test.CheckboxTest" class="method navigator-link" hash-for-method="checkCheckbox1">checkCheckbox1</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="test.JavaScriptAlertsTest" class="method navigator-link" hash-for-method="dismissConfirm">dismissConfirm</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -114,6 +124,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Automation_Suite" title="test.LoginTest" class="method navigator-link" hash-for-method="emptyUsername">emptyUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="test.JavaScriptAlertsTest" class="method navigator-link" hash-for-method="enterTextInPrompt">enterTextInPrompt</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -163,6 +178,11 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="test.JavaScriptAlertsTest" class="method navigator-link" hash-for-method="verifyResultMessage">verifyResultMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Automation_Suite" title="test.DropdownTest" class="method navigator-link" hash-for-method="verifySelectedOption">verifySelectedOption</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -178,6 +198,42 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Automation_Suite" class="panel Automation_Suite">
+          <div class="suite-Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.JavaScriptAlertsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="acceptAlert">
+                  </a> <!-- acceptAlert -->
+                  <span class="method-name">acceptAlert</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="dismissConfirm">
+                  </a> <!-- dismissConfirm -->
+                  <span class="method-name">dismissConfirm</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterTextInPrompt">
+                  </a> <!-- enterTextInPrompt -->
+                  <span class="method-name">enterTextInPrompt</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyResultMessage">
+                  </a> <!-- verifyResultMessage -->
+                  <span class="method-name">verifyResultMessage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Suite-class-passed -->
           <div class="suite-Automation_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -308,6 +364,7 @@
       &lt;class name=&quot;test.LoginTest&quot;/&gt;
       &lt;class name=&quot;test.CheckboxTest&quot;/&gt;
       &lt;class name=&quot;test.DropdownTest&quot;/&gt;
+      &lt;class name=&quot;test.JavaScriptAlertsTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Regression Tests --&gt;
 &lt;/suite&gt; &lt;!-- Automation Suite --&gt;
@@ -321,7 +378,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Regression Tests (3 classes)</span>
+                <span class="test-name">Regression Tests (4 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -347,59 +404,75 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(13);
+data.addRows(17);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'validLogin')
+data.setCell(0, 1, 'logout')
 data.setCell(0, 2, 'test.LoginTest')
-data.setCell(0, 3, 3035);
+data.setCell(0, 3, 1739);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'logout')
+data.setCell(1, 1, 'invalidPassword')
 data.setCell(1, 2, 'test.LoginTest')
-data.setCell(1, 3, 1654);
+data.setCell(1, 3, 1330);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'invalidUsername')
+data.setCell(2, 1, 'emptyPassword')
 data.setCell(2, 2, 'test.LoginTest')
-data.setCell(2, 3, 1130);
+data.setCell(2, 3, 1128);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'invalidPassword')
+data.setCell(3, 1, 'validLogin')
 data.setCell(3, 2, 'test.LoginTest')
-data.setCell(3, 3, 985);
+data.setCell(3, 3, 1125);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'emptyUsername')
 data.setCell(4, 2, 'test.LoginTest')
-data.setCell(4, 3, 924);
+data.setCell(4, 3, 1057);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'emptyPassword')
+data.setCell(5, 1, 'invalidUsername')
 data.setCell(5, 2, 'test.LoginTest')
-data.setCell(5, 3, 879);
+data.setCell(5, 3, 662);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'toggleCheckbox')
-data.setCell(6, 2, 'test.CheckboxTest')
-data.setCell(6, 3, 248);
+data.setCell(6, 1, 'dismissConfirm')
+data.setCell(6, 2, 'test.JavaScriptAlertsTest')
+data.setCell(6, 3, 397);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'uncheckCheckbox2')
 data.setCell(7, 2, 'test.CheckboxTest')
-data.setCell(7, 3, 196);
+data.setCell(7, 3, 348);
 data.setCell(8, 0, 8)
 data.setCell(8, 1, 'checkCheckbox1')
 data.setCell(8, 2, 'test.CheckboxTest')
-data.setCell(8, 3, 183);
+data.setCell(8, 3, 307);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'selectOption1')
-data.setCell(9, 2, 'test.DropdownTest')
-data.setCell(9, 3, 182);
+data.setCell(9, 1, 'enterTextInPrompt')
+data.setCell(9, 2, 'test.JavaScriptAlertsTest')
+data.setCell(9, 3, 256);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'selectOption2')
-data.setCell(10, 2, 'test.DropdownTest')
-data.setCell(10, 3, 182);
+data.setCell(10, 1, 'toggleCheckbox')
+data.setCell(10, 2, 'test.CheckboxTest')
+data.setCell(10, 3, 238);
 data.setCell(11, 0, 11)
-data.setCell(11, 1, 'verifyCheckboxState')
-data.setCell(11, 2, 'test.CheckboxTest')
-data.setCell(11, 3, 162);
+data.setCell(11, 1, 'selectOption1')
+data.setCell(11, 2, 'test.DropdownTest')
+data.setCell(11, 3, 232);
 data.setCell(12, 0, 12)
 data.setCell(12, 1, 'verifySelectedOption')
 data.setCell(12, 2, 'test.DropdownTest')
-data.setCell(12, 3, 150);
+data.setCell(12, 3, 207);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'selectOption2')
+data.setCell(13, 2, 'test.DropdownTest')
+data.setCell(13, 3, 148);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'acceptAlert')
+data.setCell(14, 2, 'test.JavaScriptAlertsTest')
+data.setCell(14, 3, 134);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyResultMessage')
+data.setCell(15, 2, 'test.JavaScriptAlertsTest')
+data.setCell(15, 3, 106);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyCheckboxState')
+data.setCell(16, 2, 'test.CheckboxTest')
+data.setCell(16, 3, 62);
 window.suiteTableData['Automation_Suite']= { tableData: data, tableDiv: 'times-div-Automation_Suite'}
 return data;
 }
@@ -437,213 +510,280 @@ return data;
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">1229 ms</span>
+                <span class="method-start">1212 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">validLogin</span>
-                <span class="method-start">2479 ms</span>
+                <span class="method-start">4131 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">5542 ms</span>
+                <span class="method-start">5276 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">5923 ms</span>
+                <span class="method-start">5526 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">6824 ms</span>
+                <span class="method-start">6347 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">invalidUsername</span>
-                <span class="method-start">9511 ms</span>
+                <span class="method-start">9214 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">10652 ms</span>
+                <span class="method-start">9888 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">10990 ms</span>
+                <span class="method-start">10058 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">11899 ms</span>
+                <span class="method-start">10858 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">invalidPassword</span>
-                <span class="method-start">14184 ms</span>
+                <span class="method-start">13480 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">15174 ms</span>
+                <span class="method-start">14817 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">15628 ms</span>
+                <span class="method-start">15088 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">16528 ms</span>
+                <span class="method-start">16011 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">emptyUsername</span>
-                <span class="method-start">20574 ms</span>
+                <span class="method-start">18753 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">21503 ms</span>
+                <span class="method-start">19813 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">21826 ms</span>
+                <span class="method-start">20149 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">22713 ms</span>
+                <span class="method-start">21020 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">emptyPassword</span>
-                <span class="method-start">24978 ms</span>
+                <span class="method-start">24196 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">25862 ms</span>
+                <span class="method-start">25328 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">26144 ms</span>
+                <span class="method-start">25593 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initPages</span>
-                <span class="method-start">27024 ms</span>
+                <span class="method-start">26470 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">logout</span>
-                <span class="method-start">29354 ms</span>
+                <span class="method-start">29150 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">31016 ms</span>
+                <span class="method-start">30894 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">test.CheckboxTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">31350 ms</span>
+                <span class="method-start">31218 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initialize</span>
-                <span class="method-start">32211 ms</span>
+                <span class="method-start">32073 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">checkCheckbox1</span>
-                <span class="method-start">34257 ms</span>
+                <span class="method-start">34445 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">34442 ms</span>
+                <span class="method-start">34756 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">34784 ms</span>
+                <span class="method-start">35022 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initialize</span>
-                <span class="method-start">35681 ms</span>
+                <span class="method-start">35991 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">uncheckCheckbox2</span>
-                <span class="method-start">37835 ms</span>
+                <span class="method-start">38327 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">38042 ms</span>
+                <span class="method-start">38678 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">38333 ms</span>
+                <span class="method-start">39007 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initialize</span>
-                <span class="method-start">39203 ms</span>
+                <span class="method-start">39835 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifyCheckboxState</span>
-                <span class="method-start">41429 ms</span>
+                <span class="method-start">41997 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">41602 ms</span>
+                <span class="method-start">42064 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">41976 ms</span>
+                <span class="method-start">42409 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">initialize</span>
-                <span class="method-start">42869 ms</span>
+                <span class="method-start">43261 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">toggleCheckbox</span>
-                <span class="method-start">45024 ms</span>
+                <span class="method-start">45797 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">45282 ms</span>
+                <span class="method-start">46042 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">test.DropdownTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">45620 ms</span>
+                <span class="method-start">46412 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setupPage</span>
-                <span class="method-start">46533 ms</span>
+                <span class="method-start">47240 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">selectOption1</span>
-                <span class="method-start">48711 ms</span>
+                <span class="method-start">49779 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">48895 ms</span>
+                <span class="method-start">50015 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">49158 ms</span>
+                <span class="method-start">50378 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setupPage</span>
-                <span class="method-start">50097 ms</span>
+                <span class="method-start">51242 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">selectOption2</span>
-                <span class="method-start">52194 ms</span>
+                <span class="method-start">53569 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">52387 ms</span>
+                <span class="method-start">53719 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
-                <span class="method-start">52710 ms</span>
+                <span class="method-start">54087 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setupPage</span>
-                <span class="method-start">53644 ms</span>
+                <span class="method-start">54952 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">verifySelectedOption</span>
-                <span class="method-start">55642 ms</span>
+                <span class="method-start">57830 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">55796 ms</span>
+                <span class="method-start">58040 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.JavaScriptAlertsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">58407 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setupPage</span>
+                <span class="method-start">59222 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">acceptAlert</span>
+                <span class="method-start">61884 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">62020 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">62352 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setupPage</span>
+                <span class="method-start">63186 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dismissConfirm</span>
+                <span class="method-start">65552 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">65951 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">66240 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setupPage</span>
+                <span class="method-start">67182 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterTextInPrompt</span>
+                <span class="method-start">69867 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70124 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">70499 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setupPage</span>
+                <span class="method-start">71418 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyResultMessage</span>
+                <span class="method-start">73604 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">73714 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
