@@ -1,0 +1,1 @@
+{"uuid":"bd8047de-2ca6-4c3e-92d1-afba69d591d6","name":"test.DropdownTest.setupPage","children":["d3e2b767-9090-4639-a329-82531836606f"],"description":"","befores":[{"name":"setupPage","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1785538763261,"stop":1785538765373}],"afters":[],"start":1785538763261,"stop":1785538765373}
